@@ -2,6 +2,20 @@
 # Each entry is ("md", text) or ("code", source). build_notebook.py executes the
 # code cells in order and writes the notebook with outputs embedded.
 
+
+# CMP6202 - Artificial Intelligence and Machine Learning
+# Generative AI Attribution
+#
+# Claude (Anthropic) was used to generate and develop the Python
+# implementation, including data exploration, preprocessing,
+# feature engineering, model training, tuning and evaluation.
+#
+# The implementation and its results were reviewed and checked
+# by the author. Methodological corrections and limitations
+# are discussed in Sections 4-6 of the accompanying report.
+#
+# See Section 1.3 of the report for the full AI declaration.
+
 CELLS = [
 ("md", """# Room Occupancy Detection from Environmental Sensors
 **CMP6202 Artificial Intelligence and Machine Learning - Individual Coursework (D2)**
