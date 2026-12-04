@@ -30,7 +30,7 @@ results/                      metric tables as CSV (generated)
 Python 3.10+.
 
 ```bash
-git clone <this-repo-url>
+git clone https://github.com/noumxan/occupancy-ml.git
 cd occupancy-ml
 python -m venv .venv
 # Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
