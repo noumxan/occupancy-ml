@@ -2,6 +2,23 @@
 
 Used because Jupyter was not available in the build environment; the resulting
 notebook is a standard nbformat-4 file that runs normally in Jupyter/VS Code.
+
+
+"""
+CMP6202 - Notebook Generation Utility
+
+Executes the cells defined in cells.py and generates
+occupancy_analysis.ipynb with embedded outputs.
+
+Generative AI Attribution:
+Claude (Anthropic) assisted with the development of
+the Python implementation. The resulting code and
+outputs were reviewed and checked by the author.
+
+See Section 1.3 of the accompanying report for
+the full AI declaration.
+"""
+
 """
 import ast, base64, io, json, sys, contextlib, os
 import matplotlib
