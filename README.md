@@ -42,6 +42,8 @@ notebook, `figures/` and `results/`. The run takes under a minute on a laptop. A
 
 Developed with Python 3.13, numpy 2.5, pandas 3.0, scikit-learn 1.9, matplotlib 3.11, seaborn 0.13, scipy 1.18.
 
+## Generative AI use: Claude (Anthropic) was used to generate and develop the Python implementation under my direction. I reviewed, executed and verified the code and its outputs. Further details are provided in Section 1.3 of the accompanying report.
+
 ## Method in brief
 
 1. Combine the three files and sort them by time. Then split **chronologically**: train on 2-10 Feb, test on 11-18 Feb.
