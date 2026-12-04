@@ -1,7 +1,5 @@
 # Room Occupancy Detection from Environmental Sensors
 
-CMP6202 Artificial Intelligence and Machine Learning (Birmingham City University), individual coursework.
-
 A binary classifier predicts whether an office room is **occupied** from minute-level temperature, humidity,
 light and CO2 readings. Typical uses are demand-controlled heating, ventilation and lighting in smart buildings.
 
@@ -54,10 +52,6 @@ Developed with Python 3.13, numpy 2.5, pandas 3.0, scikit-learn 1.9, matplotlib 
 6. Select the final model by CV score, never by the test score. Evaluate on the test week with confusion matrices, ROC and permutation importance.
 7. Further experiments: feature-set ablation (including a model without the Light sensor), decision-threshold tuning, and error analysis.
 
-## Generative AI declaration
-
-The code was generated with Claude (Anthropic) under the author's direction. The author reviewed, ran and checked it.
-See Section 1.3 of the report for the full declaration.
 
 ## Data citation
 
